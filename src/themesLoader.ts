@@ -163,7 +163,6 @@ const namesCorrectionMap = {
   "Eduardo Da Costa": ["Eduardo Da Costa", "Eduardo Da Costa"],
   emi: ["emi", "Emi"],
   "Erik Soderlund": ["Erik Soderlund", "Erik Sôderlund", "Erik Söderlund"],
-  "Esse Design": ["Esse Design", "Moss Design"],
   "G. Vié": ["G. Vie", "G. Vié"],
   "Graeme Hunt": ["Gaeme Hunt", "Graeme C. Hunt", "Graeme Hunt"],
   "Hans van Kampen": ["Hans v. Kampen", "Hans van Kampen"],
