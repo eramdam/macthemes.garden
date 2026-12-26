@@ -931,15 +931,15 @@
     "archiveFilename": "silverlinerblue.sit"
   },
   {
-    "name": "DT • Rumpled SteelSkin",
+    "name": "DT • Soft Grey",
     "authors": "Dragon Tongue",
     "year": "2002",
     "about": "public/themes/attachments/about-atthgpjdnzqyy0upp-image.png",
     "showcase": "public/themes/attachments/showcase-attqwsygzufrdbf0w-image.png",
-    "archiveFileName2": "dtrumpledsteelskin.sit",
+    "archiveFileName2": "dtsoftgreyfe.sit",
     "ksaSampler": "public/themes/attachments/ksa-sampler-attm2edgkssidnjje-image.png",
     "created": "2026-04-25T17:10:44.000Z",
-    "archiveFilename": "dtrumpledsteelskin.sit"
+    "archiveFilename": "dtsoftgreyfe.sit"
   },
   {
     "name": "Steel",
@@ -7208,15 +7208,15 @@
     "archiveFilename": "silverado.sit"
   },
   {
-    "name": "Silver Vines",
+    "name": "Silver Mini Vines",
     "authors": "Martha Royer",
     "year": "2000",
     "about": "public/themes/attachments/about-att2wsbbdulefso1h-image.png",
     "showcase": "public/themes/attachments/showcase-attzjloiy3zqsot7g-image.png",
-    "archiveFileName2": "silvervines.sit",
+    "archiveFileName2": "silverminivines.sit",
     "ksaSampler": "public/themes/attachments/ksa-sampler-att9cshouvkeoq29o-image.png",
     "created": "2026-04-19T19:42:23.000Z",
-    "archiveFilename": "silvervines.sit"
+    "archiveFilename": "silverminivines.sit"
   },
   {
     "name": "Silversion",
@@ -14490,7 +14490,7 @@
     "archiveFilename": "octopusgarden.sit"
   },
   {
-    "name": "Old Slate",
+    "name": "Old Dominion Slate/Clay/Mud",
     "year": "1999",
     "about": "public/themes/attachments/about-attzseqplzbfyk3vs-image.png",
     "showcase": "public/themes/attachments/showcase-attfltmgejlpckgnd-image.png",
@@ -14500,7 +14500,7 @@
     "archiveFilename": "olddominion.sit"
   },
   {
-    "name": "Old Slate",
+    "name": "Old Dominion Slate",
     "year": "1999",
     "about": "public/themes/attachments/about-attja8ex0omjye5dr-image.png",
     "showcase": "public/themes/attachments/showcase-attipsjhqo7et9nm2-image.png",
@@ -14520,7 +14520,7 @@
     "archiveFilename": "olddominion.sit"
   },
   {
-    "name": "Old Mud",
+    "name": "Old Dominion Mud",
     "year": "1999",
     "about": "public/themes/attachments/about-attjeexoiv95twpkh-image.png",
     "showcase": "public/themes/attachments/showcase-atttilqm25btkrbra-image.png",
@@ -23596,14 +23596,15 @@
     "archiveFilename": "empty.sit"
   },
   {
-    "name": "Necromancy",
+    "name": "Endless Night",
     "authors": "Randy Allen Chikosky",
     "year": "1998",
     "about": "public/themes/attachments/about-attwe0kkr6xrvv3s5-image.png",
     "showcase": "public/themes/attachments/showcase-att5kaoi5a2qhsggu-image.png",
+    "archiveFileName2": "endlessnight.sit",
     "ksaSampler": "public/themes/attachments/ksa-sampler-att9qnalnbqjagv4q-image.png",
     "created": "2024-05-05T05:07:16.000Z",
-    "archiveFilename": "necromancy.sit"
+    "archiveFilename": "endlessnight.sit"
   },
   {
     "name": "Endangered",
@@ -44439,7 +44440,7 @@
     "archiveFilename": "redbuttons.sit"
   },
   {
-    "name": "Red Buttons",
+    "name": "Red Buttons Silver",
     "authors": "Steve Levinson",
     "year": "1997",
     "about": "public/themes/attachments/about-att6ranhtcc6vxryw-image.png",
@@ -48579,7 +48580,7 @@
     "archiveFilename": "jonsscheme.sit"
   },
   {
-    "name": "Jon's Scheme 2000",
+    "name": "Jon's Scheme 2000 Deluxe",
     "authors": "Jon Bettencourt",
     "year": "1999",
     "about": "public/themes/attachments/about-attdcmb6usun9a9et-image.png",
